@@ -1,0 +1,990 @@
+Nov 27, 2017 06:34:15: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:15: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:15: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:15: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:15: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:15: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:15: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:15: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:15: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:15: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:15: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:16: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:17: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:18: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:19: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:21: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:22: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:23: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:25: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:26: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:26: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:26: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:26: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:26: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:26: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:26: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:26: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:26: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:26: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:26: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:26: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:26: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:34:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:21: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:21: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:21: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:22: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:23: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:24: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:25: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:25: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:25: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:25: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:25: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:25: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:25: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:25: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:25: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:25: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:25: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:25: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:25: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:26: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:41:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:27: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:28: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:29: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:30: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:31: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:32: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:33: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:34: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:35: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:36: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:37: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:38: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:39: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:42: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:43: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:44: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:45: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:46: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:47: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:48: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:49: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:50: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:51: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:52: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:52: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:52: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:52: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:52: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:52: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:52: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:52: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:52: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:53: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:53: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:53: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:53: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:53: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:53: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:53: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:53: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:53: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:53: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:53: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:53: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:53: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:54: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:54: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:54: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:54: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:54: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:54: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:54: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:54: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:54: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:54: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:54: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:55: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:55: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:55: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:55: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:55: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:55: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:55: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:55: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:55: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:55: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:55: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:56: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:57: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:57: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:57: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:57: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:57: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:57: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:57: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:57: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:57: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:57: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:57: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:57: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:58: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:58: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:58: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:58: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:58: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:58: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:58: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:58: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:58: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:58: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:58: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:59: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:59: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:59: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:59: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:59: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:59: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:59: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:59: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:41:59: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:00: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:00: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:00: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:00: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:00: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:00: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:00: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:00: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:00: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:00: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:01: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:01: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:01: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:01: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:01: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:01: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:01: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:42:01: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:43:53: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'JobID' cannot be null
+Nov 27, 2017 06:43:53: MySQL error on Db::create().
+Nov 27, 2017 06:55:19: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 06:55:19: MySQL error on Db::create().
+Nov 27, 2017 07:00:58: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 07:00:58: MySQL error on Db::create().
+Nov 27, 2017 07:10:14: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 07:10:14: MySQL error on Db::create().
+Nov 27, 2017 07:10:41: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 07:10:41: MySQL error on Db::create().
+Nov 27, 2017 07:11:54: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 07:11:54: MySQL error on Db::create().
+Nov 27, 2017 07:12:40: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 07:12:41: MySQL error on Db::create().
+Nov 27, 2017 07:21:21: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 07:21:21: MySQL error on Db::create().
+Nov 27, 2017 07:22:03: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 07:22:03: MySQL error on Db::create().
+Nov 27, 2017 07:23:24: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 07:23:24: MySQL error on Db::create().
+Nov 27, 2017 07:25:02: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+Nov 27, 2017 07:25:02: MySQL error on Db::create().

@@ -1,0 +1,33 @@
+<div class="col-md-12 center">
+    <h3>Upload Source CSV File</h3>
+</div>
+<br>&nbsp;
+<form id="launchForm" class="csvForm" action="/upload" method="post" enctype="multipart/form-data">
+    <div class="row clearfix center">
+        <div class="file-upload grn">
+            <label>
+                <input id="TrafficSource" name="trafficDetails" type="file">
+                <span>Select CSV file</span>
+            </label>
+        </div>
+        <span id="fileKwds" class="row clearfix center"></span>
+    </div>
+    <div class="row clearfix center">
+        <button id="start" type="submit" class="btn btn-primary">Upload</button>
+        <img id="spinner" src="{IMG_URI}spinner.gif" border="0" style="display: none;">
+    </div>
+</form>
+
+<script type="text/javascript">
+$(document).ready(function() {
+    $("#TrafficSource").change(function(){
+        var filename = $(this).val().replace(/.*\\/, "");
+        $("#fileKwds").html("Selected: <b>" + filename + "</b>");
+    });
+    
+    $("#launchForm").submit(function(){
+        $("#start").hide();
+        $("#spinner").show();
+    });
+});
+</script>
